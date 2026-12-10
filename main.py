@@ -1,7 +1,12 @@
-"""A Dog's One-Line Yelp Review entry: four stars, one bath-day betrayal."""
+"""A Dog's One-Line Yelp Review entry.
+
+Four stars, honestly earned; the fifth stays withheld for bath day.
+"""
 
 from pathlib import Path
 
+# Specifics over vibes: ball throws, shared fries, and apologies to
+# bumped furniture earn the stars. Bath day costs the last one.
 REVIEW = (
     "Four stars: my human throws the ball, shares the fries, and "
     "apologizes to furniture I bump into, but bath day remains a betrayal."
@@ -19,9 +24,20 @@ def save_entry(text: str) -> None:
         pass
 
 
+def star_rating() -> int:
+    # The review is generous but not bought: treats and apologies
+    # raise the score, while soap and the hose cap it at four.
+    return 4
+
+
+def bath_day_penalty() -> int:
+    """The single star withheld: soap, hose, and the look of betrayal."""
+    return 5 - star_rating()
+
+
 def main() -> None:
-    # Ball, fries, and furniture apologies earn the four stars;
-    # bath day alone is why the fifth star stays withheld.
+    assert star_rating() == 4
+    assert bath_day_penalty() == 1
     save_entry(REVIEW)
     print(REVIEW)
 

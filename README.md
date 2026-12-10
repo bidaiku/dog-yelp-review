@@ -18,5 +18,5 @@ It writes the entry line to `/output/entry.txt` and prints it.
 
 A good Yelp review lists specifics, not vibes. The dog credits the
 ball throws, the shared fries, and the apologies to bumped furniture,
-then withholds the fifth star for bath day — loyal, fair, and still
+then withholds the fifth star for bath day: loyal, fair, and still
 holding a grudge.
